@@ -1,7 +1,8 @@
 Welcome to the Expenses-Tracker wiki!
 **# Expense Tracker**
 
-## Project Description**# Expense Tracker**
+## Project Description**
+# Expense Tracker**
 Expense Tracker is a simple web application designed to help users manage their personal finances by tracking their expenses. It allows users to add items with their names, quantities, units, and amounts, and calculates the total expenses.
 
 ## Features
